@@ -26,7 +26,6 @@ Building real-world applications with Python and modern web technologies.
 
 **Programming Languages**
 - Python
-- Java
 - JavaScript
 
 **Frontend Development**
