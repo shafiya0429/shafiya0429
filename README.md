@@ -152,3 +152,19 @@
 *Building meaningful solutions through technology.*
 
 </div>
+
+
+---
+
+## 🐍 My GitHub Contributions
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/shafiya0429/shafiya0429/output/github-contribution-grid-snake-dark.svg"
+     alt="GitHub contribution snake animation"
+     width="100%" />
+
+</div>
+
+---
+
